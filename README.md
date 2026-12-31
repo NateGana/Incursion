@@ -1,7 +1,6 @@
 
 Incursion is an interactive browser simulation of a fictional collision between Earth-616 and Earth-838. At normal speed, eight hours unfold in 32 seconds as the two worlds approach and the boundary between their universes breaks down.
 
-
 Getting started
 Download or clone the repository, then open index.html in a modern browser. Keep style.css in the same folder. The simulation runs offline without a build step or local server.
 Exploring the simulation
