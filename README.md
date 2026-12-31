@@ -15,3 +15,5 @@ Reset	R
 Seek	Drag the timeline or select a phase
 Change speed	Choose 0.5×, 1×, 2×, or 4×
 Built with HTML, CSS, and JavaScript. The animation uses WebGL with a Canvas 2D fallback.
+
+live link:
