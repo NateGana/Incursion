@@ -8,7 +8,6 @@ Exploring the simulation
 - Field Guide — Explore each Earth and learn what happens in each phase.
 - Event Log — Revisit a recorded event or download the log as a text file.
 
-
 Controls
 Action	Control
 Play or pause	Space
